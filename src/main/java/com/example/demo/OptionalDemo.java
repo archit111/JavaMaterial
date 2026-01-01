@@ -12,7 +12,7 @@ public class OptionalDemo {
         if (checkNull.isPresent()){
             System.out.println(words[5].toLowerCase());
         }else{
-            System.out.println("word is null");
+            System.out.println("word is nullable");
         }
 
     }
